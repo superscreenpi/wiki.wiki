@@ -1,5 +1,7 @@
 When developing a PWA on the superscreen.github.io domain, please conform to this checklist.
 
+**Note:** A lot of these requirements are met if you create your app repository using the [react-app-template](https://github.com/superscreenpi/react-app-template/generate).
+
 1. Use the `-app` prefix on your repository
 2. Make sure your manifest/PWA is correctly configured:
    - `package.json` `name` is `@superscreenpi/<repo name>`
@@ -12,4 +14,4 @@ When developing a PWA on the superscreen.github.io domain, please conform to thi
 4. Use `@superscreenpi/uikit` for a unified look-and-feel as well as dark-mode support.
 
 
-**Finally:** When your app is done, add it to superscreenpi/launcher.
+**Finally:** When your app is done, add it to [superscreenpi/launcher](https://github.com/superscreenpi/react-app-template/generate).
